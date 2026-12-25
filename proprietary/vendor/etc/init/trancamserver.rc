@@ -1,4 +1,6 @@
 service vendor.trancamserver-aidl /vendor/bin/hw/trancamserver
+    interface aidl vendor.transsion.hardware.trancam.trancamserver.ITrancamserver/default
     class hal
     user system
     group system
+    seclabel u:r:trancamserver:s0

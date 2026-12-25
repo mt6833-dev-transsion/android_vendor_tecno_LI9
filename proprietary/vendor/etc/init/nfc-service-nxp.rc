@@ -1,4 +1,7 @@
 service vendor.nfc_hal_service /vendor/bin/hw/android.hardware.nfc-service.nxp_v
+    interface aidl android.hardware.nfc.INfc/default
+    interface aidl vendor.nxp.nxpnfc_aidl.INxpNfc/default
     class hal
     user nfc
     group nfc drmrpc system
+    seclabel u:r:hal_nfc_default:s0

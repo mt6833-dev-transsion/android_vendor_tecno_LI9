@@ -1,9 +1,9 @@
 service vendor.face-default /vendor/bin/hw/android.hardware.biometrics.face-service
+    interface aidl android.hardware.biometrics.face.IFace/default
     class hal
     user system
     group system
     task_profiles ProcessCapacityHigh
     capabilities SYS_NICE
     rlimit rtprio 10 10
-
-
+    seclabel u:r:hal_face_default:s0
